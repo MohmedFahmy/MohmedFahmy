@@ -99,7 +99,7 @@ I believe in writing **clean, testable, and maintainable code**, embracing feedb
 
 | Project | Description | Tech Stack |
 |----------|--------------|-------------|
-| 🚉 **Smart Train Ticket App** | A mobile app to search and book train tickets with online payment. | Flutter, Node.js, MongoDB |
+| 🚉 **Smart Train Booking App** | A mobile app to search and book train tickets with online payment. | Flutter, Node.js, MongoDB |
 | 🛍️ **E-Commerce App** | A modern shopping app integrated with Supabase and Stripe payment. | Flutter, Supabase |
 | 🚚 **Freight Management System** | Backend for shipment tracking and dynamic pricing logic. | Node.js, MongoDB |
 
