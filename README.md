@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Mohamed Fahmy — Software Developer" width="100%" />
+<img src="assets/banner.png" alt="Mohamed Fahmy, Software Developer" width="100%" />
 
 # Hi, I'm Mohamed.
 
@@ -14,6 +14,12 @@ Node and Express second, for the other shape of the same job: MongoDB, a documen
 
 Where it's going: I want to be the person who takes a service from a schema to something running that another team can depend on. That's the job I'm working toward, and I'd rather say it plainly than sound like I'm already there.
 
+## Where I come from
+
+Two years of Flutter and Dart came first, and I don't treat that as the part before the real work. Bloc, Provider and GetX taught me what state does when a screen rebuilds at the wrong moment. Integrating REST APIs from the client side taught me what a bad response shape costs the person on the other end of it. The Flutter apps on my GitHub are the record of those two years. I also teach Flutter at NTI, in classes of about twenty students, which is where I found out that I only really understand something once I have to explain it to someone else.
+
+So the honest reason I ended up on the backend is not that I stopped liking the app. It's that after two years of consuming APIs, I wanted to be the one deciding what they return.
+
 ## How I build
 
 I start from the boundaries. Who can call this, what can they see, and what happens when they ask for something that isn't theirs comes before the first endpoint, because it's the decision that is expensive to add later.
@@ -24,6 +30,12 @@ Then the README, written for someone who has never seen the repository: how to r
 
 And I leave the limitation written down. Everything I've shipped has something I know is wrong and haven't fixed yet. Writing it down is cheaper than letting someone else find it.
 
+## Featured work
+
+- [TaskManager](https://github.com/MohmedFahmy/TaskManager): a .NET 8 task API with JWT and refresh-token rotation, per-user isolation and 17 tests.
+- [lsat_update](https://github.com/MohmedFahmy/lsat_update): the backend of my graduation project, with trains, offers and seat bookings on MongoDB.
+- [Graduation-Project](https://github.com/MohmedFahmy/Graduation-Project): the Flutter client for that same system.
+
 ## Technologies
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
@@ -33,6 +45,11 @@ And I leave the limitation written down. Everything I've shipped has something I
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MohmedFahmy&show_icons=true&theme=tokyonight&hide=issues" height="150" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohmedFahmy&layout=compact&theme=tokyonight" height="150" alt="Most used languages" />
+</p>
 
 ## Currently
 
