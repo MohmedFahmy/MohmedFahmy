@@ -53,8 +53,8 @@ And I leave the limitation written down. Everything I've shipped has something I
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohmedFahmy&show_icons=true&theme=tokyonight&hide=issues" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohmedFahmy&layout=compact&theme=tokyonight" height="150" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MohmedFahmy&show_icons=true&theme=default&hide=issues" height="150" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohmedFahmy&layout=compact&theme=default&hide=jupyter%20notebook&langs_count=6" height="150" alt="Most used languages" />
 </p>
 
 ## Skills
