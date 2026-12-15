@@ -51,6 +51,14 @@ And I leave the limitation written down. Everything I've shipped has something I
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohmedFahmy&layout=compact&theme=tokyonight" height="150" alt="Most used languages" />
 </p>
 
+## Skills
+
+**Backend** — C#, ASP.NET Core 8, Entity Framework Core, REST API design, JWT authentication, FluentValidation, LINQ, xUnit
+**Databases** — SQL Server, Oracle, MySQL, MongoDB
+**Mobile** — Flutter, Dart, Bloc, Provider, GetX, Firebase, Supabase
+**Tools & delivery** — Git, GitHub, GitHub Actions, Swagger/OpenAPI, Postman
+**Cloud** — AWS
+
 ## Currently
 
 Testing, and the parts around the code: configuration and secrets in the right place, CI running the build and the tests on every pull request, and getting an API deployed instead of leaving it on localhost.
