@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="Mohamed Fahmy — Software Developer" width="100%" />
+
 # Hi, I'm Mohamed.
 
 I'm a software engineer in Cairo, two years into building mobile apps and now moving deliberately to the backend. The part of the work I wanted to get better at stopped being the screen. It became what an endpoint is allowed to return, who is allowed to ask for it, and what the data looks like once a second person touches it.
