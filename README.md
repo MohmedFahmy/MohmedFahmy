@@ -53,11 +53,36 @@ And I leave the limitation written down. Everything I've shipped has something I
 
 ## Skills
 
-**Backend** — C#, ASP.NET Core 8, Entity Framework Core, REST API design, JWT authentication, FluentValidation, LINQ, xUnit
-**Databases** — SQL Server, Oracle, MySQL, MongoDB
-**Mobile** — Flutter, Dart, Bloc, Provider, GetX, Firebase, Supabase
-**Tools & delivery** — Git, GitHub, GitHub Actions, Swagger/OpenAPI, Postman
-**Cloud** — AWS
+**Backend**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat)
+![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat)
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+
+**Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Bloc](https://img.shields.io/badge/Bloc-2A2D34?style=flat)
+![GetX](https://img.shields.io/badge/GetX-8E44AD?style=flat&logo=getx&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
 
 ## Currently
 
