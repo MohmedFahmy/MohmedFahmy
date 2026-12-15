@@ -2,11 +2,11 @@
 
 # Hi, I'm Mohamed.
 
-I'm a software engineer in Cairo, two years into building mobile apps and now moving deliberately to the backend. The part of the work I wanted to get better at stopped being the screen. It became what an endpoint is allowed to return, who is allowed to ask for it, and what the data looks like once a second person touches it.
+I'm a software engineer in Cairo, two years into building mobile apps and now moving deliberately to the backend. I work on both sides of a product: the client that people touch and the API behind it. The part of the work I wanted to get better at stopped being the screen. It became what an endpoint is allowed to return, who is allowed to ask for it, and what the data looks like once a second person touches it.
 
 ## The path I'm on
 
-I'm walking this in an order, and I'm not pretending it's finished.
+I'm deepening the server side deliberately, and I'm not pretending that part is finished.
 
 .NET first, because it's where the parts that matter are hardest to fake: C#, ASP.NET Core, EF Core and SQL Server, a relational schema with migrations behind it, and a request pipeline I can explain line by line instead of trusting.
 
@@ -71,9 +71,17 @@ And I leave the limitation written down. Everything I've shipped has something I
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![Bloc](https://img.shields.io/badge/Bloc-2A2D34?style=flat)
+![Provider](https://img.shields.io/badge/Provider-4285F4?style=flat)
 ![GetX](https://img.shields.io/badge/GetX-8E44AD?style=flat&logo=getx&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-3949AB?style=flat)
+![OOP](https://img.shields.io/badge/OOP-555555?style=flat)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-555555?style=flat)
+![Dio/REST](https://img.shields.io/badge/Dio%2FREST-0175C2?style=flat)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Sqflite](https://img.shields.io/badge/Sqflite-003B57?style=flat)
+![Responsive UI](https://img.shields.io/badge/Responsive_UI-6C63FF?style=flat)
+![Figma to UI](https://img.shields.io/badge/Figma_to_UI-F24E1E?style=flat&logo=figma&logoColor=white)
 
 **Tools**
 
@@ -83,6 +91,16 @@ And I leave the limitation written down. Everything I've shipped has something I
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+
+**Languages**
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
 
 ## Currently
 
